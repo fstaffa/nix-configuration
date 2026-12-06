@@ -17,6 +17,11 @@
     };
     programs.gamescope.enable = true;
 
+    programs.localsend = {
+      enable = true;
+      openFirewall = true;
+    };
+
     # obs virtual camera
     # nixpkgs kernel.dev now ships System.map, so the kernel's modules_install
     # runs depmod; strip its index files so they don't collide with the
