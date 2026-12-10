@@ -28,10 +28,10 @@ in
 
   home.packages = with pkgs; [
     # Development
-    jetbrains.datagrip
-    jetbrains.webstorm
-    jetbrains.rider
-    jetbrains.clion
+    datagrip
+    webstorm
+    rider
+    clion
 
     # video
     obs-studio

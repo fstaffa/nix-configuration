@@ -9,10 +9,10 @@
     keymapp
 
     # Development
-    jetbrains.datagrip
-    jetbrains.webstorm
-    jetbrains.rider
-    jetbrains.clion
+    datagrip
+    webstorm
+    rider
+    clion
     vscode-fhs
     bruno-appimage
     bruno-cli

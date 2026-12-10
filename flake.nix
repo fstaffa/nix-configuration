@@ -127,6 +127,11 @@
           # Instead, you should set nixpkgs configs here
           # (https://nixos.org/manual/nixpkgs/stable/#idm140737322551056)
           config.allowUnfree = true;
+          # rider flagged insecure (CVE-2026-111497, CVE-2026-114938; nixpkgs#590447)
+          config.permittedInsecurePackages = [
+            "rider-2026.2.4"
+            "clion-2026.2.4.1"
+          ];
         }
       );
 

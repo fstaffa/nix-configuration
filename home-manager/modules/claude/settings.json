@@ -84,6 +84,7 @@
       "Bash(find *)",
       "Bash(ls *)",
       "Bash(glab *)",
+      "Bash(curl --location 'https://api.media.atlassian.com/file/binary*')",
       "Bash(git status:*)",
       "Bash(git branch:*)",
       "Bash(git diff:*)",
